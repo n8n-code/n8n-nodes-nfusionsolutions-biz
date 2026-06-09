@@ -53,10 +53,34 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Currencies | Get historical prices for requested currency pairs, Get list of currency pairs supported by the history endpoint, Get latest mid rate for requested currency pairs, Get list of currencies supported by the rate endpoint, Get latest summary for requested currency pairs, Get list of currency pairs supported by the summary endpoint |
-| Metals | Get historical benchmark prices for requested metals, Get latest benchmark prices for requested metals, Get list of symbols supported by the benchmark endpoints, Get historical spot prices for requested metals, Get historical performance for requested metals, Get historical annual performance for requested metals, Get historical spot ratio prices for requested metals, Get latest spot summary for requested metal ratios, Get latest spot summary for requested metals, Get list of symbols supported by the spot endpoints, Get list of currencies supported by metals endpoints for currency conversion |
+<details>
+<summary><b>Currencies</b> (6 operations)</summary>
+
+- Get historical prices for requested currency pairs
+- Get list of currency pairs supported by the history endpoint
+- Get latest mid rate for requested currency pairs
+- Get list of currencies supported by the rate endpoint
+- Get latest Summary for requested currency pairs
+- Get list of currency pairs supported by the Summary endpoint
+
+</details>
+
+<details>
+<summary><b>Metals</b> (11 operations)</summary>
+
+- Get historical benchmark prices for requested metals
+- Get latest Benchmark prices for requested metals
+- Get list of symbols supported by the benchmark endpoints
+- Get historical Spot prices for requested metals
+- Get Historical Performance for requested metals
+- Get Historical Annual Performance for requested metals
+- Get historical Spot Ratio prices for requested metals
+- Get latest Spot Summary for requested metal ratios
+- Get latest Spot Summary for requested metals
+- Get list of symbols supported by the spot endpoints
+- Get list of currencies supported by metals endpoints for currency conversion
+
+</details>
 
 ---
 

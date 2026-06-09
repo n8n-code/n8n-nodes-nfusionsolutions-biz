@@ -387,11 +387,11 @@ export const metalsDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Json",
+					"name": "JSON",
 					"value": "json"
 				},
 				{
-					"name": "Xml",
+					"name": "XML",
 					"value": "xml"
 				}
 			],
@@ -577,11 +577,11 @@ export const metalsDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Json",
+					"name": "JSON",
 					"value": "json"
 				},
 				{
-					"name": "Xml",
+					"name": "XML",
 					"value": "xml"
 				}
 			],
@@ -657,11 +657,11 @@ export const metalsDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Json",
+					"name": "JSON",
 					"value": "json"
 				},
 				{
-					"name": "Xml",
+					"name": "XML",
 					"value": "xml"
 				}
 			],
@@ -948,11 +948,11 @@ export const metalsDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Json",
+					"name": "JSON",
 					"value": "json"
 				},
 				{
-					"name": "Xml",
+					"name": "XML",
 					"value": "xml"
 				}
 			],
@@ -1138,11 +1138,11 @@ export const metalsDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Json",
+					"name": "JSON",
 					"value": "json"
 				},
 				{
-					"name": "Xml",
+					"name": "XML",
 					"value": "xml"
 				}
 			],
@@ -1328,11 +1328,11 @@ export const metalsDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Json",
+					"name": "JSON",
 					"value": "json"
 				},
 				{
-					"name": "Xml",
+					"name": "XML",
 					"value": "xml"
 				}
 			],
@@ -1535,11 +1535,11 @@ export const metalsDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Json",
+					"name": "JSON",
 					"value": "json"
 				},
 				{
-					"name": "Xml",
+					"name": "XML",
 					"value": "xml"
 				}
 			],
@@ -1641,11 +1641,11 @@ export const metalsDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Json",
+					"name": "JSON",
 					"value": "json"
 				},
 				{
-					"name": "Xml",
+					"name": "XML",
 					"value": "xml"
 				}
 			],
@@ -1831,11 +1831,11 @@ export const metalsDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Json",
+					"name": "JSON",
 					"value": "json"
 				},
 				{
-					"name": "Xml",
+					"name": "XML",
 					"value": "xml"
 				}
 			],
@@ -1911,11 +1911,11 @@ export const metalsDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Json",
+					"name": "JSON",
 					"value": "json"
 				},
 				{
-					"name": "Xml",
+					"name": "XML",
 					"value": "xml"
 				}
 			],
@@ -1991,11 +1991,11 @@ export const metalsDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Json",
+					"name": "JSON",
 					"value": "json"
 				},
 				{
-					"name": "Xml",
+					"name": "XML",
 					"value": "xml"
 				}
 			],

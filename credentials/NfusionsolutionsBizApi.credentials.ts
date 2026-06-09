@@ -8,7 +8,7 @@ import type {
 export class NfusionsolutionsBizApi implements ICredentialType {
 	name = 'N8nDevNfusionsolutionsBizApi';
 
-	displayName = 'nfusionsolutions-biz API';
+	displayName = 'Nfusionsolutions Biz API';
 
 	icon: Icon = { light: 'file:../nodes/NfusionsolutionsBiz/nfusionsolutions-biz.png', dark: 'file:../nodes/NfusionsolutionsBiz/nfusionsolutions-biz.dark.png' };
 
@@ -22,7 +22,7 @@ export class NfusionsolutionsBizApi implements ICredentialType {
 			default: 'https://api.nfusionsolutions.biz',
 			required: true,
 			placeholder: 'https://api.nfusionsolutions.biz',
-			description: 'The base URL of your nfusionsolutions-biz API server',
+			description: 'The base URL of your Nfusionsolutions Biz API server',
 		},
 		{
 			displayName: 'API Key',

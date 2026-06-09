@@ -4,14 +4,14 @@ import { metalsDescription } from './resources/metals';
 
 export class NfusionsolutionsBiz implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nfusionsolutions-biz',
+		displayName: 'Nfusionsolutions Biz',
 		name: 'N8nDevNfusionsolutionsBiz',
 		icon: { light: 'file:./nfusionsolutions-biz.png', dark: 'file:./nfusionsolutions-biz.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'NFusion Solutions provides REST APIs that deliver enterprise-grade financial data. Data sets include real-time and histor..',
-		defaults: { name: 'nfusionsolutions-biz' },
+		defaults: { name: 'Nfusionsolutions Biz' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
